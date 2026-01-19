@@ -25,3 +25,9 @@ This project predicts the likelihood of heart disease in patients using machine 
 1. Clone the repository:  
    ```bash
    git clone https://github.com/Vinu-Sri/heart-disease-prediction.git
+
+2. Open the notebook in Jupyter:
+
+   heart_disease_prediction.ipynb
+
+3. Run cells step by step to reproduce the analysis and forecasts
